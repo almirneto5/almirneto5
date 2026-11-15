@@ -300,43 +300,43 @@
   <g id="public-contribution-energy">
 <g>
   <title>18 contribuições em 2026-07-23</title>
-  <circle cx="662.8926" cy="152.7717" r="10.5556" fill="#39D353" opacity="0.12">
+  <circle cx="646" cy="150.3168" r="10.5556" fill="#39D353" opacity="0.12">
     <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
-      keyTimes="0;0.6449;0.6699;0.98;1"
+      keyTimes="0;0.6283;0.6533;0.98;1"
       values="0.12;0.35;0;0;0.12"/>
   </circle>
-  <path d="M 657.337 152.7717 H 668.4482 M 662.8926 147.2161 V 158.3273"
+  <path d="M 640.4444 150.3168 H 651.5556 M 646 144.7612 V 155.8724"
     stroke="#39D353" stroke-width="2" stroke-linecap="round" filter="url(#orbGlow)">
     <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
-      keyTimes="0;0.6449;0.6699;0.98;1"
+      keyTimes="0;0.6283;0.6533;0.98;1"
       values="1;1;0;0;1"/>
   </path>
 </g>
 <g>
   <title>7 contribuições em 2026-07-24</title>
-  <circle cx="665.3058" cy="141.998" r="9.8636" fill="#39D353" opacity="0.12">
+  <circle cx="648.4132" cy="139.7659" r="9.8636" fill="#39D353" opacity="0.12">
     <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
-      keyTimes="0;0.6473;0.6723;0.98;1"
+      keyTimes="0;0.6307;0.6557;0.98;1"
       values="0.12;0.35;0;0;0.12"/>
   </circle>
-  <path d="M 660.4422 141.998 H 670.1694 M 665.3058 137.1344 V 146.8616"
+  <path d="M 643.5496 139.7659 H 653.2768 M 648.4132 134.9023 V 144.6295"
     stroke="#39D353" stroke-width="2" stroke-linecap="round" filter="url(#orbGlow)">
     <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
-      keyTimes="0;0.6473;0.6723;0.98;1"
+      keyTimes="0;0.6307;0.6557;0.98;1"
       values="1;1;0;0;1"/>
   </path>
 </g>
 <g>
   <title>2 contribuições em 2026-08-26</title>
-  <circle cx="744.9421" cy="163.0681" r="9.0789" fill="#8B5CF6" opacity="0.12">
+  <circle cx="728.0496" cy="163.5975" r="9.0789" fill="#8B5CF6" opacity="0.12">
     <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
-      keyTimes="0;0.7255;0.7505;0.98;1"
+      keyTimes="0;0.7089;0.7339;0.98;1"
       values="0.12;0.35;0;0;0.12"/>
   </circle>
-  <path d="M 740.8632 163.0681 H 749.021 M 744.9421 158.9892 V 167.147"
+  <path d="M 723.9707 163.5975 H 732.1285 M 728.0496 159.5186 V 167.6764"
     stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" filter="url(#orbGlow)">
     <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
-      keyTimes="0;0.7255;0.7505;0.98;1"
+      keyTimes="0;0.7089;0.7339;0.98;1"
       values="1;1;0;0;1"/>
   </path>
 </g>
